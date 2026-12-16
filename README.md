@@ -22,3 +22,12 @@ Upgrade to **[SiteSpec Agency Audit Automation Kit (Pro Edition)](https://sitesp
 - **Make.com Scenario Blueprint + GitHub Actions CI/CD Quality Gate**
 - **Full Security Header & `llms.txt` Preset Library** (Next.js, Vercel, Cloudflare Workers, Nginx)
 - **Agency Delivery SOP, Pricing Guide & Value-First Outreach Templates**
+
+---
+
+## Ecosystem: Need Hosted Edge API Speed?
+
+Pair this local CLI with the **SiteSpec Audit REST API** running on Cloudflare Workers (`0%` local CPU overhead):
+- **RapidAPI Hub (Free Tier Included):** https://rapidapi.com/Fernandoalf06/api/sitespec-audit
+- **Live Edge API Docs:** https://sitespec-audit-api.cllgfernando04.workers.dev/
+- **API Client Examples, CI Gate & n8n Repo:** https://github.com/Fernandoalf06/sitespec-audit-examples
