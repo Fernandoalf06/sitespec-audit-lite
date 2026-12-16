@@ -16,7 +16,7 @@ node cli/local_auditor.mjs --url https://example.com --out audit.json
 
 ## Need White-Label PDF Client Reports, n8n/Make Automations & Batch Prospecting?
 
-Upgrade to **[SiteSpec Agency Audit Automation Kit (Pro Edition)](https://stuffed407.gumroad.com/l/sitespec-agency-audit-kit)** on Gumroad (`$29`, or `$19` with early-bird code `EARLYAGENCY`):
+Upgrade to **[SiteSpec Agency Audit Automation Kit (Pro Edition)](https://sitespecstudio.gumroad.com/l/sitespec-agency-audit-kit)** on Gumroad (`$29`, or `$19` with early-bird code `EARLYAGENCY`):
 - **White-Label Executive HTML/PDF Report Generator** (agency branding + P0/P1/P2 roadmap)
 - **3 Importable n8n Workflows** (Webhook-to-report, CSV bulk prospect qualifier, Weekly client regression monitor)
 - **Make.com Scenario Blueprint + GitHub Actions CI/CD Quality Gate**
